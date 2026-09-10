@@ -12,11 +12,11 @@ export const credentialsMap = {
     password: Cypress.env("CYPRESS_MANAGER1_PASSWORD"),
   },
   ADMIN: {
-    email: "test+admin@mail.hei.school",
+    email: "test.admin@mail.hei.school",
     password: Cypress.env("CYPRESS_ADMIN1_PASSWORD"),
   },
   MONITOR: {
-    email: "test+monitor@mail.hei.school",
+    email: "test.monitor@mail.hei.school",
     password: Cypress.env("CYPRESS_MONITOR1_PASSWORD"),
   },
 };
